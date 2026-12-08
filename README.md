@@ -54,11 +54,11 @@ Entries marked **(ours)** are from that site or from our papers.
 
 - **(ours)** [Long-form, FAQ, fresh dates, quotes: seven page formats we tested, and the week-1 result that vanished](https://aiseolabnotes.com/notes/seven-page-formats/) - Seven formats against held-back pages, read for four weeks.
 - [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735)
-- [C-SEO Bench: Does Conversational SEO Work?](https://arxiv.org/abs/2506.11097)
+- [C-SEO Bench: Does Conversational SEO Work?](https://arxiv.org/abs/2506.11097) ([code](https://github.com/parameterlab/c-seo-bench), [data](https://huggingface.co/datasets/parameterlab/c-seo-bench))
 - [What Evidence Do Language Models Find Convincing?](https://arxiv.org/abs/2402.11782)
 - [Do Large Language Models Favor Recent Content? A Study on Recency Bias in LLM-Based Reranking](https://arxiv.org/abs/2509.11353)
 - [When Content is Goliath and Algorithm is David: The Style and Semantic Effects of Generative Search Engine](https://arxiv.org/abs/2509.14436)
-- [What Generative Search Engines Like and How to Optimize Web Content Cooperatively](https://arxiv.org/abs/2510.11438)
+- [What Generative Search Engines Like and How to Optimize Web Content Cooperatively](https://arxiv.org/abs/2510.11438) ([code](https://github.com/cxcscmu/AutoGEO))
 - [E-GEO: A Testbed for Generative Engine Optimization in E-Commerce](https://arxiv.org/abs/2511.20867)
 - [SAGEO Arena: A Realistic Environment for Evaluating Search-Augmented Generative Engine Optimization](https://arxiv.org/abs/2602.12187)
 - [Humanity's Last Choice: A Common Evaluation Standard for Generative Engine Optimization](https://arxiv.org/abs/2610.23541)
@@ -67,12 +67,12 @@ Entries marked **(ours)** are from that site or from our papers.
 ## Which sources get cited, and how engines choose
 
 - **(ours)** [Does ranking in Google mean ChatGPT reads your page? One month of glasp.co, page by page](https://aiseolabnotes.com/notes/google-and-assistants-pick-different-pages/) - Google clicks against assistant fetches for the same pages.
-- [Search Arena: Analyzing Search-Augmented LLMs](https://arxiv.org/abs/2506.05334)
+- [Search Arena: Analyzing Search-Augmented LLMs](https://arxiv.org/abs/2506.05334) ([code](https://github.com/lmarena/search-arena), [data](https://huggingface.co/datasets/lmarena-ai/search-arena-24k))
 - [News Source Citing Patterns in AI Search Systems](https://arxiv.org/abs/2507.05301)
 - [Source Coverage and Citation Bias in LLM-based vs. Traditional Search Engines](https://arxiv.org/abs/2512.09483)
 - [Navigating the Shift: A Comparative Analysis of Web Search and Generative AI Response Generation](https://arxiv.org/abs/2601.16858)
 - [Answer Bubbles: Information Exposure in AI-Mediated Search](https://arxiv.org/abs/2603.16138)
-- [From Citation Selection to Citation Absorption: A Measurement Framework for Generative Engine Optimization Across AI Search Platforms](https://arxiv.org/abs/2604.25707)
+- [From Citation Selection to Citation Absorption: A Measurement Framework for Generative Engine Optimization Across AI Search Platforms](https://arxiv.org/abs/2604.25707) ([code](https://github.com/yaojingang/geo-citation-lab))
 - [Synthetic Sources?: Auditing Generative Search Engine Citations for Evidence of AI-Generated Sources](https://arxiv.org/abs/2605.23684)
 - [Prominence-Stratified Failure Modes in Retrieval-Augmented Commercial Recommendation: A 37,000-Run Audit](https://arxiv.org/abs/2605.27439)
 - [From Public Posts to AI-Search Citations: Measuring the Fragility of AI Search](https://arxiv.org/abs/2610.11932)
@@ -82,11 +82,11 @@ Entries marked **(ours)** are from that site or from our papers.
 ## Measurement method
 
 - **(ours)** [We read how 13 AI visibility trackers say they measure. Two state a margin of error for their own score.](https://aiseolabnotes.com/notes/how-ai-visibility-trackers-measure/) - A reading of published methods, not an experiment; listed because scores are compared with it.
-- [Non-Determinism of "Deterministic" LLM Settings](https://arxiv.org/abs/2408.04667)
+- [Non-Determinism of "Deterministic" LLM Settings](https://arxiv.org/abs/2408.04667) ([code](https://github.com/breckbaldwin/llm-stability))
 
 ## Manipulation
 
-- [Manipulating Large Language Models to Increase Product Visibility](https://arxiv.org/abs/2404.07981)
+- [Manipulating Large Language Models to Increase Product Visibility](https://arxiv.org/abs/2404.07981) ([code](https://github.com/aounon/llm-rank-optimizer))
 - [Ranking Manipulation for Conversational Search Engines](https://arxiv.org/abs/2406.03589)
 - [VoteGEO-Bench: Measuring the Impact of Generative Engine Optimization on Electoral Visibility](https://arxiv.org/abs/2610.21330)
 
