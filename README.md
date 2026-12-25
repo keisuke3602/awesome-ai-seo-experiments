@@ -9,6 +9,7 @@ done, and what came out.
 
 Maintained by [Kei Watanabe](https://aiseolabnotes.com/about/), who writes [AI SEO Lab Notes](https://aiseolabnotes.com/).
 Entries marked **(ours)** are from that site or from our papers.
+Entries marked **(submitted by the author)** were sent in by the person or company that did the work.
 
 ## What gets listed
 
@@ -83,8 +84,8 @@ Entries marked **(ours)** are from that site or from our papers.
 
 - **(ours)** [We read how 13 AI visibility trackers say they measure. Two state a margin of error for their own score.](https://aiseolabnotes.com/notes/how-ai-visibility-trackers-measure/) - A reading of published methods, not an experiment; listed because scores are compared with it.
 - [Non-Determinism of "Deterministic" LLM Settings](https://arxiv.org/abs/2408.04667) ([code](https://github.com/breckbaldwin/llm-stability))
-- [Run-to-run noise: what one AI answer tells you and what three do](https://broadcastwell.com/research/run-to-run-noise) ([data](https://doi.org/10.5281/zenodo.22982432)) - 140 buyer questions, three runs each on five engines, 22 to 23 September 2026. 1,785 of 8,055 single-run namings were not repeated by both other runs.
-- [Track whether ChatGPT Search recommends your tool for $0.0012 a check](https://getlinkbunny.com/articles/track-chatgpt-search-recommendations-dataforseo) ([data](https://getlinkbunny.com/downloads/dataforseo/chatgpt-search-first-picks.csv)) - One question asked once a day for 15 days, November 15 to 29, 2026. Using the labels in the article's table, the first pick changed in 11 of 14 day-to-day comparisons.
+- **(submitted by the author)** [Run-to-run noise: what one AI answer tells you and what three do](https://broadcastwell.com/research/run-to-run-noise) ([data](https://doi.org/10.5281/zenodo.22982431)) - 140 buyer questions, three runs each on five engines, 22 to 23 September 2026. 1,765 of 8,458 single-run namings were not repeated by both other runs (count corrected by the author on December 23, 2026; the data files keep the first count, 1,785 of 8,055).
+- **(submitted by the author)** [Track whether ChatGPT Search recommends your tool for $0.0012 a check](https://getlinkbunny.com/articles/track-chatgpt-search-recommendations-dataforseo) ([data](https://getlinkbunny.com/downloads/dataforseo/chatgpt-search-first-picks.csv)) - One question asked once a day for 15 days, November 15 to 29, 2026. Using the labels in the article's table, the first pick changed in 11 of 14 day-to-day comparisons.
 
 ## Manipulation
 
