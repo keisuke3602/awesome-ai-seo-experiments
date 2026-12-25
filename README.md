@@ -83,6 +83,7 @@ Entries marked **(ours)** are from that site or from our papers.
 
 - **(ours)** [We read how 13 AI visibility trackers say they measure. Two state a margin of error for their own score.](https://aiseolabnotes.com/notes/how-ai-visibility-trackers-measure/) - A reading of published methods, not an experiment; listed because scores are compared with it.
 - [Non-Determinism of "Deterministic" LLM Settings](https://arxiv.org/abs/2408.04667) ([code](https://github.com/breckbaldwin/llm-stability))
+- [Run-to-run noise: what one AI answer tells you and what three do](https://broadcastwell.com/research/run-to-run-noise) ([data](https://doi.org/10.5281/zenodo.22982432)) - 140 buyer questions, three runs each on five engines, 22 to 23 September 2026. 1,785 of 8,055 single-run namings were not repeated by both other runs.
 
 ## Manipulation
 
