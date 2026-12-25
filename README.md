@@ -102,7 +102,7 @@ Pull requests are open to everyone.
 - No affiliate links, no tracking parameters, no pages behind a sign-up.
 - Spam, and entries that are only a product page, are closed without comment.
 
-If the list is useful to you, a star helps other people find it. New experiments from our own site go out by email: [subscribe to AI SEO Lab Notes](https://aiseolabnotes.substack.com/subscribe).
+If the list is useful to you, a star helps other people find it. New experiments from our own site go out by email: [subscribe to AI SEO Lab Notes](https://read.aiseolabnotes.com/subscribe).
 
 ## License
 
