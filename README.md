@@ -31,11 +31,7 @@ Entries marked **(submitted by the author)** were sent in by the person or compa
 - [Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out](https://arxiv.org/abs/2611.37645)
 - [Fetch, Read, Reuse: How AI Search Agents Bend the Web's Rules](https://arxiv.org/abs/2611.30546)
 - [When 200 OK Is Not an Answer: Silent Fetch Failures in Agentic Web Content Acquisition](https://arxiv.org/abs/2611.00884)
-- [What GPTBot Saw on My Site: No Images, No CSS, No
- Sitemap](https://benchjournal.com/gptbot-log-analysis/) - Seven days of raw server logs (4,265 requests, 12–19 October
- 2026) on two sites on one host: robots.txt allowed GPTBot and it got 429 on 14 of 14 requests, while a browser and
- OAI-SearchBot got 200 in the same minute. A one-character change in the user agent (GPTBotX) returned 200 — a
- user-agent rule at the host's CDN edge, not a rate limiter.
+- **(submitted by the author)** [What GPTBot Saw on My Site: No Images, No CSS, No Sitemap](https://benchjournal.com/gptbot-log-analysis/) - Seven days of raw server logs, 12 to 19 October 2026, from two sites on one host. On the first site (4,265 requests), robots.txt allowed GPTBot, but it got status 429 on 14 of 14 requests; on the second site, on 323 of 363. In later tests, a one-character change in the user agent (GPTBotX) returned 200, which the author reads as a user-agent rule at the host's CDN edge.
 
 ## What an assistant can read on a page
 
