@@ -45,8 +45,8 @@ Entries marked **(submitted by the author)** were sent in by the person or compa
 - **(ours)** [Can you see a click from ChatGPT or Claude in your analytics? 40 clicks we made ourselves](https://aiseolabnotes.com/notes/chatgpt-clicks-are-tagged-claude-clicks-are-not/) - Known clicks followed into the log and into GA4.
 - **(ours)** [ChatGPT traffic came back in GA4. In our CDN logs, the referrer never did.](https://aiseolabnotes.com/notes/chatgpt-traffic-came-back-in-ga4/) - The October 2026 week when ChatGPT links lost their tag.
 - **(ours)** [AI bot hits went down where human clicks went up](https://aiseolabnotes.com/notes/bot-hits-down-clicks-up/) - Why we stopped using fetch counts as an outcome.
-- **(ours)** [Our ChatGPT traffic grew 37x. Our work was worth about 2x of it.](https://aiseolabnotes.com/notes/what-the-37x-was-worth/) - Platform growth separated from our own changes.
-- **(ours)** [Disentangling Answer Engine Optimization from Platform Growth: A Log-Based Natural Experiment on ChatGPT Referral Traffic](https://arxiv.org/abs/2606.04362)
+- **(ours)** [Our ChatGPT traffic grew 37x. We can't say how much of it was our work.](https://aiseolabnotes.com/notes/what-the-37x-was-worth/) - Notice of December 2026: visits jumped in January, more than nine weeks before the first page was rewritten, and our study can't tell what the rewriting did.
+- **(ours)** [Disentangling Answer Engine Optimization from Platform Growth: A Log-Based Natural Experiment on ChatGPT Referral Traffic](https://arxiv.org/abs/2606.04362) - Version 1 is being corrected: rewriting the pages did not cause the jump of January 2026. [What was wrong](https://glasp.co/research/measuring-answer-engine-optimization).
 - **(ours)** [Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Crawls on a Long-Tail Site](https://arxiv.org/abs/2611.41860)
 - [The Attribution Crisis in LLM Search Results](https://arxiv.org/abs/2508.00838)
 - [Impact of AI Search Summaries on Website Traffic: Evidence from Google AI Overviews and Wikipedia](https://arxiv.org/abs/2602.18455)
